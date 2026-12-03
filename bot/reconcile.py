@@ -1,12 +1,12 @@
-"""Двусторонняя сверка строк CRM ↔ Альткрафт."""
+"""Двусторонняя сверка строк CRM ↔ Альт."""
 
 from __future__ import annotations
 
 from typing import Sequence
 
 
-STATUS_IN_ALT = "Есть в Альткрафте"
-STATUS_NOT_IN_ALT = "Нет в Альткрафте"
+STATUS_IN_ALT = "Есть в Альте"
+STATUS_NOT_IN_ALT = "Нет в Альте"
 STATUS_IN_CRM = "Есть в CRM"
 STATUS_NOT_IN_CRM = "Нет в CRM"
 

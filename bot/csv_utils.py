@@ -8,8 +8,8 @@ from typing import Iterable, Sequence
 
 RESULT_HEADERS = (
     "Данные CRM",
-    "Сверка с Альткрафтом",
-    "Данные Альткрафта",
+    "Сверка с Альтом",
+    "Данные Альта",
     "Сверка с CRM",
 )
 
